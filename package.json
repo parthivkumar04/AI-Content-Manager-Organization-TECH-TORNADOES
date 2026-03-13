@@ -1,0 +1,29 @@
+{
+  "name": "ai-cms-project",
+  "version": "1.0.0",
+  "description": "AI-Powered Content Management System",
+  "type": "module",
+  "scripts": {
+    "quality:report": "node quality-report.js",
+    "quality:frontend": "cd frontend && npm run quality:check",
+    "quality:backend": "cd backend && npm run quality:check",
+    "quality:all": "npm run quality:frontend && npm run quality:backend && npm run quality:report",
+    "lint:frontend": "cd frontend && npm run lint",
+    "lint:backend": "cd backend && npm run lint",
+    "lint:all": "npm run lint:frontend && npm run lint:backend",
+    "audit:frontend": "cd frontend && npm run security:audit",
+    "audit:backend": "cd backend && npm run security:audit",
+    "audit:all": "npm run audit:frontend && npm run audit:backend",
+    "test:frontend": "cd frontend && npm run test:coverage",
+    "test:backend": "cd backend && npm run test:coverage",
+    "test:all": "npm run test:frontend && npm run test:backend"
+  },
+  "keywords": [
+    "ai",
+    "cms",
+    "content-management",
+    "semantic-search"
+  ],
+  "author": "TECH-TORNADOES",
+  "license": "ISC"
+}

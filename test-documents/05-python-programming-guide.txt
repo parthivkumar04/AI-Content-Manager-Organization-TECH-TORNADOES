@@ -1,0 +1,127 @@
+FILENAME: python-programming-guide.txt
+FILE_TYPE: txt
+LANGUAGE: English
+TAGS: tutorial, programming, python, beginner, guide
+SOURCE: Internal Wiki
+DATE: 2024-11-10
+CATEGORY: Tutorial
+
+PYTHON PROGRAMMING GUIDE FOR BEGINNERS
+
+Introduction to Python
+======================
+
+Python is a high-level, interpreted programming language known for its simplicity and readability. It's an excellent choice for beginners and professionals alike.
+
+Why Learn Python?
+-----------------
+* Easy to learn and read
+* Versatile (web, data science, AI, automation)
+* Large community and extensive libraries
+* High demand in job market
+* Great for rapid prototyping
+
+Getting Started
+---------------
+
+1. Install Python
+   - Download from python.org
+   - Choose Python 3.x version
+   - Add to PATH during installation
+
+2. Choose an IDE
+   - PyCharm (Professional)
+   - VS Code (Lightweight)
+   - Jupyter Notebook (Data Science)
+   - IDLE (Built-in)
+
+Basic Syntax
+------------
+
+Variables:
+name = "John"
+age = 25
+height = 5.9
+
+Data Types:
+- Strings: "Hello World"
+- Integers: 42
+- Floats: 3.14
+- Booleans: True, False
+- Lists: [1, 2, 3]
+- Dictionaries: {"key": "value"}
+
+Control Flow:
+if condition:
+    # do something
+elif other_condition:
+    # do something else
+else:
+    # default action
+
+Loops:
+for item in collection:
+    print(item)
+
+while condition:
+    # repeat
+
+Functions:
+def greet(name):
+    return f"Hello, {name}!"
+
+Classes:
+class Person:
+    def __init__(self, name):
+        self.name = name
+    
+    def introduce(self):
+        print(f"Hi, I'm {self.name}")
+
+Popular Libraries
+-----------------
+
+Data Science:
+- NumPy: Numerical computing
+- Pandas: Data manipulation
+- Matplotlib: Data visualization
+- Scikit-learn: Machine learning
+
+Web Development:
+- Django: Full-stack framework
+- Flask: Micro framework
+- FastAPI: Modern API framework
+
+Automation:
+- Selenium: Web automation
+- Beautiful Soup: Web scraping
+- Requests: HTTP library
+
+Best Practices
+--------------
+1. Follow PEP 8 style guide
+2. Write clear, descriptive variable names
+3. Add comments and docstrings
+4. Use virtual environments
+5. Write unit tests
+6. Handle exceptions properly
+7. Keep functions small and focused
+
+Next Steps
+----------
+- Practice coding daily
+- Build small projects
+- Contribute to open source
+- Join Python communities
+- Read Python documentation
+- Take online courses
+- Solve coding challenges
+
+Resources
+---------
+- Official Python Documentation
+- Real Python tutorials
+- Python.org
+- Stack Overflow
+- GitHub repositories
+- Python Discord communities

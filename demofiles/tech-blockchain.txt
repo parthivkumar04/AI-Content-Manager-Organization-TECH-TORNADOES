@@ -1,0 +1,15 @@
+Understanding Blockchain Technology
+
+Blockchain is a distributed ledger technology that maintains a secure and decentralized record of transactions. Each block contains transaction data, a timestamp, and a cryptographic hash of the previous block.
+
+Core Features:
+- Decentralization: No single point of control
+- Immutability: Records cannot be altered retroactively
+- Transparency: All participants can view the ledger
+- Security: Cryptographic protection of data
+
+Use Cases:
+Originally created for Bitcoin, blockchain now powers cryptocurrencies, smart contracts, supply chain tracking, digital identity verification, and decentralized finance (DeFi).
+
+Consensus Mechanisms:
+Proof of Work and Proof of Stake are common methods for validating transactions and maintaining network security.

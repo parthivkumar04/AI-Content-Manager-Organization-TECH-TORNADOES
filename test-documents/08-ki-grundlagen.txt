@@ -1,0 +1,219 @@
+FILENAME: ki-grundlagen.txt
+FILE_TYPE: txt
+LANGUAGE: German
+TAGS: beginner, AI, guide, german, tutorial
+SOURCE: Internal Wiki
+DATE: 2024-06-10
+CATEGORY: Tutorial
+
+KÜNSTLICHE INTELLIGENZ: GRUNDLAGEN UND ANWENDUNGEN
+
+Einführung
+==========
+
+Künstliche Intelligenz (KI) ist die Fähigkeit von Maschinen, menschliche Intelligenz nachzuahmen. Diese Technologie verändert unsere Welt grundlegend.
+
+Was ist KI?
+-----------
+
+KI-Systeme können:
+* Lernen aus Erfahrungen
+* Muster erkennen
+* Entscheidungen treffen
+* Probleme lösen
+* Natürliche Sprache verstehen
+
+Arten von KI
+------------
+
+1. Schwache KI (Narrow AI)
+   - Spezialisiert auf bestimmte Aufgaben
+   - Beispiele: Spracherkennung, Bildklassifizierung
+   - Heute weit verbreitet
+
+2. Starke KI (General AI)
+   - Menschenähnliche Intelligenz
+   - Kann verschiedene Aufgaben lösen
+   - Noch theoretisch
+
+3. Superintelligenz
+   - Übertrifft menschliche Intelligenz
+   - Zukunftsvision
+   - Ethische Bedenken
+
+Maschinelles Lernen
+-------------------
+
+Grundlegende Konzepte:
+
+Überwachtes Lernen:
+- Training mit beschrifteten Daten
+- Vorhersage von Ergebnissen
+- Beispiele: Spam-Filter, Kreditbewertung
+
+Unüberwachtes Lernen:
+- Finden von Mustern in Daten
+- Keine Beschriftungen erforderlich
+- Beispiele: Kundensegmentierung, Anomalieerkennung
+
+Verstärkendes Lernen:
+- Lernen durch Versuch und Irrtum
+- Belohnungssystem
+- Beispiele: Spielstrategien, Robotik
+
+Neuronale Netze
+---------------
+
+Aufbau:
+- Eingabeschicht
+- Versteckte Schichten
+- Ausgabeschicht
+
+Aktivierungsfunktionen:
+- ReLU (Rectified Linear Unit)
+- Sigmoid
+- Tanh
+- Softmax
+
+Training:
+- Backpropagation
+- Gradientenabstieg
+- Optimierungsalgorithmen
+
+Deep Learning
+-------------
+
+Tiefe neuronale Netze mit vielen Schichten.
+
+Architekturen:
+* Convolutional Neural Networks (CNN)
+  - Bildverarbeitung
+  - Objekterkennung
+  
+* Recurrent Neural Networks (RNN)
+  - Sequenzverarbeitung
+  - Zeitreihenanalyse
+  
+* Transformer
+  - Sprachmodelle
+  - Übersetzung
+
+Anwendungsbereiche
+------------------
+
+Gesundheitswesen:
+- Diagnoseunterstützung
+- Medikamentenentwicklung
+- Patientenüberwachung
+- Bildanalyse
+
+Automobilindustrie:
+- Autonomes Fahren
+- Fahrerassistenzsysteme
+- Predictive Maintenance
+- Verkehrsoptimierung
+
+Finanzwesen:
+- Betrugserkennung
+- Risikobewertung
+- Algorithmischer Handel
+- Kundenservice
+
+Einzelhandel:
+- Personalisierte Empfehlungen
+- Bestandsverwaltung
+- Preisoptimierung
+- Chatbots
+
+Werkzeuge und Bibliotheken
+--------------------------
+
+Python-Bibliotheken:
+- TensorFlow: Deep Learning Framework
+- PyTorch: Flexibles ML-Framework
+- Scikit-learn: Klassisches ML
+- Keras: High-Level API
+- Pandas: Datenverarbeitung
+- NumPy: Numerische Berechnungen
+
+Entwicklungsumgebungen:
+- Jupyter Notebook
+- Google Colab
+- PyCharm
+- Visual Studio Code
+
+Cloud-Plattformen:
+- Google Cloud AI
+- Amazon AWS
+- Microsoft Azure
+- IBM Cloud
+
+Herausforderungen
+-----------------
+
+Technische Herausforderungen:
+- Datenverfügbarkeit
+- Rechenleistung
+- Modellkomplexität
+- Interpretierbarkeit
+
+Ethische Fragen:
+- Datenschutz
+- Algorithmische Verzerrung
+- Transparenz
+- Verantwortlichkeit
+
+Gesellschaftliche Auswirkungen:
+- Arbeitsmarktveränderungen
+- Bildungsanforderungen
+- Soziale Ungleichheit
+- Sicherheitsrisiken
+
+Lernressourcen
+---------------
+
+Online-Kurse:
+- Coursera: Machine Learning von Andrew Ng
+- edX: MIT-Kurse
+- Udacity: AI-Nanodegree
+- Fast.ai: Praktisches Deep Learning
+
+Bücher:
+- "Künstliche Intelligenz" von Stuart Russell
+- "Deep Learning" von Ian Goodfellow
+- "Machine Learning Yearning" von Andrew Ng
+
+Websites:
+- ArXiv.org: Forschungspapiere
+- Towards Data Science: Tutorials
+- KDnuggets: News und Ressourcen
+- GitHub: Open-Source-Projekte
+
+Zukunftsaussichten
+------------------
+
+Trends:
+- Größere Sprachmodelle (GPT-4, GPT-5)
+- Multimodale KI
+- Edge AI
+- Quantencomputing für KI
+- Explainable AI (XAI)
+
+Potenzielle Durchbrüche:
+- Allgemeine künstliche Intelligenz
+- Bewusstsein in Maschinen
+- Mensch-Maschine-Schnittstellen
+- Automatisierte Wissenschaft
+
+Fazit
+-----
+
+KI ist eine transformative Technologie mit enormem Potenzial. Das Verständnis der Grundlagen ist entscheidend für die Teilnahme an dieser Revolution.
+
+Nächste Schritte:
+1. Python lernen
+2. Mathematik auffrischen
+3. Online-Kurse absolvieren
+4. Eigene Projekte starten
+5. Community beitreten
+6. Kontinuierlich lernen

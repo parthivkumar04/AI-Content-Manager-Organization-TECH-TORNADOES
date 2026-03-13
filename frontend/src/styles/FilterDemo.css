@@ -1,0 +1,114 @@
+/* Filter Demo Page Styles */
+.filter-demo-container {
+  min-height: 100vh;
+  padding: 32px 16px;
+}
+
+.filter-demo-content {
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+.filter-demo-header-card {
+  margin-bottom: 24px;
+}
+
+.filter-demo-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1f2937;
+}
+
+.filter-demo-description {
+  font-size: 1.125rem;
+  color: #6b7280;
+  margin-bottom: 24px;
+  line-height: 1.75;
+}
+
+.filter-demo-button {
+  padding: 16px 32px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.filter-demo-features-card {
+  margin-bottom: 24px;
+}
+
+.filter-demo-features-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #1f2937;
+}
+
+.filter-demo-features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.filter-demo-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.filter-demo-feature-icon {
+  font-size: 2rem;
+}
+
+.filter-demo-feature-title {
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.filter-demo-feature-description {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+.filter-demo-instructions-card {
+  margin-bottom: 24px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+}
+
+.filter-demo-instructions-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e40af;
+  margin-bottom: 12px;
+}
+
+.filter-demo-instructions-list {
+  padding-left: 24px;
+  color: #1e3a8a;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.filter-demo-note-card {
+  background: #fef3c7;
+  border: 1px solid #fde68a;
+}
+
+.filter-demo-note-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #92400e;
+  margin-bottom: 12px;
+}
+
+.filter-demo-note-text {
+  color: #78350f;
+  margin: 0;
+  line-height: 1.75;
+}

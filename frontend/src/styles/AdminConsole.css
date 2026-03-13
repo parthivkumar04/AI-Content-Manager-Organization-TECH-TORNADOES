@@ -1,0 +1,429 @@
+.admin-console {
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.admin-header h1 {
+    margin: 0;
+    color: #333;
+}
+
+.admin-controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.auto-refresh-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.btn-refresh {
+    padding: 0.5rem 1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-refresh:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+.btn-refresh:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.last-updated {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.loading {
+    text-align: center;
+    padding: 3rem;
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.error-banner {
+    background-color: #fee;
+    border: 1px solid #fcc;
+    color: #c33;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+.access-denied {
+    text-align: center;
+    padding: 3rem;
+    background-color: #fff3cd;
+    border: 1px solid #ffc107;
+    border-radius: 8px;
+    margin: 2rem auto;
+    max-width: 600px;
+}
+
+.access-denied h2 {
+    color: #856404;
+    margin-bottom: 1rem;
+}
+
+.access-denied p {
+    color: #856404;
+    margin: 0.5rem 0;
+}
+
+/* Health Overview Cards */
+.health-overview {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.health-card {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #ddd;
+}
+
+.health-card.status-healthy {
+    border-left-color: #28a745;
+}
+
+.health-card.status-warning {
+    border-left-color: #ffc107;
+}
+
+.health-card.status-critical {
+    border-left-color: #dc3545;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.card-header h3 {
+    margin: 0;
+    font-size: 1rem;
+    color: #666;
+}
+
+.status-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.status-badge.green {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-badge.orange {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-badge.red {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.status-badge.gray {
+    background-color: #e9ecef;
+    color: #495057;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.health-score {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.health-count {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.count-value {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.count-subtitle {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 0.25rem;
+}
+
+.card-timestamp {
+    font-size: 0.75rem;
+    color: #999;
+    margin-top: 0.5rem;
+}
+
+/* Health Sections */
+.health-section {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.health-section h2 {
+    margin: 0 0 1.5rem 0;
+    color: #333;
+    font-size: 1.5rem;
+}
+
+.empty-state {
+    text-align: center;
+    color: #999;
+    padding: 2rem;
+    font-style: italic;
+}
+
+/* Connector List */
+.connector-list,
+.model-list,
+.index-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.connector-item,
+.model-item,
+.index-item {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 1rem;
+    align-items: start;
+    transition: box-shadow 0.2s;
+}
+
+.connector-item:hover,
+.model-item:hover,
+.index-item:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.connector-item.status-error,
+.model-item.status-failed,
+.index-item.status-needs_attention {
+    border-left: 4px solid #dc3545;
+}
+
+.connector-item.status-active,
+.model-item.status-loaded,
+.index-item.status-healthy {
+    border-left: 4px solid #28a745;
+}
+
+.connector-item.status-inactive,
+.model-item.status-not_loaded {
+    border-left: 4px solid #ffc107;
+}
+
+.connector-info,
+.model-info,
+.index-info {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.connector-info h4,
+.model-info h4,
+.index-info h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.connector-type,
+.model-version,
+.index-collection {
+    font-size: 0.85rem;
+    color: #666;
+    background-color: #f8f9fa;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+}
+
+.connector-details,
+.model-details,
+.index-details {
+    grid-column: 1 / -1;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.connector-details p,
+.model-details p,
+.index-details p {
+    margin: 0.25rem 0;
+}
+
+.error-message {
+    color: #dc3545;
+    font-weight: 500;
+}
+
+.connector-actions,
+.model-actions,
+.index-actions {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.btn-test,
+.btn-restart,
+.btn-reload,
+.btn-rebuild {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background-color 0.2s;
+}
+
+.btn-test {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.btn-test:hover {
+    background-color: #138496;
+}
+
+.btn-restart {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.btn-restart:hover {
+    background-color: #e0a800;
+}
+
+.btn-reload {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-reload:hover {
+    background-color: #218838;
+}
+
+.btn-rebuild {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-rebuild:hover {
+    background-color: #5a6268;
+}
+
+/* Status badges for items */
+.status-badge.active,
+.status-badge.loaded,
+.status-badge.healthy {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-badge.inactive,
+.status-badge.not_loaded,
+.status-badge.loading {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-badge.error,
+.status-badge.failed,
+.status-badge.needs_attention {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .admin-console {
+        padding: 1rem;
+    }
+
+    .admin-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .health-overview {
+        grid-template-columns: 1fr;
+    }
+
+    .connector-item,
+    .model-item,
+    .index-item {
+        grid-template-columns: 1fr;
+    }
+
+    .connector-actions,
+    .model-actions,
+    .index-actions {
+        justify-content: flex-start;
+    }
+}
+
+/* Act
+ivity Log and Quick Stats Grid */
+.admin-dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+@media (max-width: 1024px) {
+    .admin-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,47 @@
+FILENAME: meeting-notes-today.txt
+FILE_TYPE: txt
+LANGUAGE: English
+TAGS: meeting, notes, team, planning
+SOURCE: Internal Wiki
+DATE: 2025-11-16
+CATEGORY: Meeting
+
+# Team Meeting Notes - November 16, 2025
+
+## Attendees
+- John Smith (PM)
+- Sarah Johnson (Dev Lead)
+- Mike Chen (Designer)
+- Lisa Brown (QA)
+
+## Agenda
+1. Sprint review
+2. Upcoming features
+3. Bug fixes
+4. Team updates
+
+## Discussion Points
+
+### Sprint Review
+- Completed 15 out of 18 tickets
+- 3 tickets moved to next sprint
+- Overall velocity: Good
+
+### Upcoming Features
+- New search functionality
+- User dashboard improvements
+- Mobile app updates
+
+### Bug Fixes
+- Fixed login issue
+- Resolved payment gateway bug
+- Updated error handling
+
+## Action Items
+- [ ] John: Update project timeline
+- [ ] Sarah: Code review by EOD
+- [ ] Mike: Finalize designs
+- [ ] Lisa: Test new features
+
+## Next Meeting
+November 23, 2025 at 10:00 AM

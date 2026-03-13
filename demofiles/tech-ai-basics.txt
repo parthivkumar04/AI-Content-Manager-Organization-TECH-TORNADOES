@@ -1,0 +1,12 @@
+Introduction to Artificial Intelligence
+
+Artificial Intelligence (AI) is the simulation of human intelligence by machines. Modern AI systems use machine learning algorithms to learn from data and improve over time.
+
+Key Concepts:
+- Machine Learning: Algorithms that learn patterns from data
+- Neural Networks: Computing systems inspired by biological brains
+- Deep Learning: Multi-layered neural networks for complex tasks
+- Natural Language Processing: Understanding and generating human language
+
+Applications:
+AI is used in image recognition, speech processing, recommendation systems, autonomous vehicles, and medical diagnosis. The field continues to evolve rapidly with new breakthroughs in transformer models and large language models.

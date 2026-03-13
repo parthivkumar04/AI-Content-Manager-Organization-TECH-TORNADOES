@@ -1,0 +1,43 @@
+FILENAME: machine-learning-basics.pdf
+FILE_TYPE: pdf
+LANGUAGE: English
+TAGS: tutorial, beginner, machine-learning, AI
+SOURCE: Medium
+DATE: 2024-11-15
+CATEGORY: Tutorial
+
+# Machine Learning Basics: A Beginner's Guide
+
+Machine learning is a subset of artificial intelligence that enables computers to learn from data without being explicitly programmed. This comprehensive guide will walk you through the fundamental concepts of machine learning.
+
+## What is Machine Learning?
+
+Machine learning algorithms build mathematical models based on sample data, known as training data, to make predictions or decisions without being explicitly programmed to perform the task. Neural networks are a key component of deep learning, which is a subset of machine learning.
+
+## Types of Machine Learning
+
+1. **Supervised Learning**: The algorithm learns from labeled training data
+2. **Unsupervised Learning**: The algorithm finds patterns in unlabeled data
+3. **Reinforcement Learning**: The algorithm learns through trial and error
+
+## Getting Started
+
+To begin your machine learning journey, you'll need to understand:
+- Python programming
+- Statistics and probability
+- Linear algebra
+- Data preprocessing techniques
+
+## Popular Algorithms
+
+- Linear Regression
+- Logistic Regression
+- Decision Trees
+- Random Forests
+- Support Vector Machines
+- K-Means Clustering
+- Neural Networks
+
+## Conclusion
+
+Machine learning is revolutionizing how we process information and make decisions. Start with the basics and gradually move to more advanced topics.
