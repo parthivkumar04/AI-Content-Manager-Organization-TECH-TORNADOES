@@ -25,7 +25,7 @@ This repository contains the source code and documentation for the AI-Powered Co
 ## 🧑‍💻 Development Team (TECH TORNADOES)
 
 - [@OMNEJAKAR](https://github.com/OMNEJAKAR) - Scrum Master
-- [@flynby4](https://github.com/flynby4) - Developer Team
+- [@parthivkumar04](https://github.com/parthivkumar04) - Developer Team
 - [@OmkarArundekar1](https://github.com/OmkarArundekar1) - Developer Team
 - [@Nixonfernandes-18](https://github.com/Nixonfernandes-18) - Developer Team
 
