@@ -1,3 +1,5 @@
+@a college project focused on following SE principles and building a coordinated project between team members 
+@note that this is not the exact repo where project was conducted as it was help in a private college controlled repo
 # AI-Powered Content Management and Organization Tool
 
 **Project ID:** P27  
